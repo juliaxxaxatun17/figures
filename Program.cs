@@ -13,6 +13,10 @@ namespace GeometryProject
             double circumference = 2 * Math.PI * radius;
             Console.WriteLine($"Длина окружности: {circumference:F2}");
 
+            double area = Math.PI * Math.Pow(radius, 2);
+            Console.WriteLine($"Площадь круга: {area:F2}");
+
+
         }
     }
 }
