@@ -22,7 +22,8 @@ namespace GeometryProject
             double perimeter = 2 * (length + width);
             Console.WriteLine($"Периметр прямоугольника: {perimeter:F2}");
 
-
+            double area2 = length * width;
+            Console.WriteLine($"Площадь прямоугольника: {area2:F2}");
         }
     }
 }
