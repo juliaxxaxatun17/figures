@@ -12,3 +12,4 @@ D:\МДК 01.01\Figures\obj\Debug\net8.0\refint\Figures.dll
 D:\МДК 01.01\Figures\obj\Debug\net8.0\Figures.pdb
 D:\МДК 01.01\Figures\obj\Debug\net8.0\Figures.genruntimeconfig.cache
 D:\МДК 01.01\Figures\obj\Debug\net8.0\ref\Figures.dll
+D:\МДК 01.01\Figures\obj\Debug\net8.0\Figures.sourcelink.json
